@@ -1,0 +1,20 @@
+{
+  "name": "pdz-remove-image-metadata",
+  "interface": {
+    "displayName": "PDZ Remove Image Metadata"
+  },
+  "plugins": [
+    {
+      "name": "pdz-remove-image-metadata",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
